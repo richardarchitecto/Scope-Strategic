@@ -2,8 +2,15 @@
   const header = document.querySelector("[data-header]");
   const hero = document.querySelector("[data-hero]");
 
+  if (header) {
+    // Solid background as soon as content starts sliding under the header.
+    const updateSolid = () => header.classList.toggle("is-solid", window.scrollY > 4);
+    updateSolid();
+    window.addEventListener("scroll", updateSolid, { passive: true });
+  }
+
   if (header && hero && "IntersectionObserver" in window) {
-    // Header turns solid once the hero is mostly out of view.
+    // Header brand appears once the hero logo is out of view.
     new IntersectionObserver(
       ([entry]) => header.classList.toggle("is-scrolled", !entry.isIntersecting),
       { rootMargin: "-64px 0px 0px 0px", threshold: 0 }
