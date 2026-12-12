@@ -177,7 +177,7 @@ section[id] { scroll-margin-top: var(--header-h); }
   display: grid;
   align-items: center;
   padding-block: calc(var(--header-h) + var(--space-3)) calc(var(--space-4) + 3.5rem);
-  background: linear-gradient(180deg, var(--sky) 0%, #edf5fc 55%, var(--surface) 100%);
+  background: linear-gradient(180deg, #dde4ec 0%, #eef1f5 55%, var(--surface) 100%);
   text-align: center;
 }
 
@@ -200,24 +200,24 @@ section[id] { scroll-margin-top: var(--header-h); }
 .hero__orb--1 {
   width: 52vmax; height: 52vmax;
   left: -18vmax; top: -16vmax;
-  background: radial-gradient(circle, #9fd3f0 0%, rgb(159 211 240 / 0) 70%);
+  background: radial-gradient(circle, #c3ccd8 0%, rgb(195 204 216 / 0) 70%);
 }
 .hero__orb--2 {
   width: 46vmax; height: 46vmax;
   right: -16vmax; top: 4vmax;
-  background: radial-gradient(circle, #7fd4e6 0%, rgb(127 212 230 / 0) 70%);
+  background: radial-gradient(circle, #b4c6d6 0%, rgb(180 198 214 / 0) 70%);
   opacity: 0.45;
 }
 .hero__orb--3 {
   width: 40vmax; height: 40vmax;
   left: 22vw; bottom: -20vmax;
-  background: radial-gradient(circle, #b9c9f5 0%, rgb(185 201 245 / 0) 70%);
+  background: radial-gradient(circle, #d4d9e2 0%, rgb(212 217 226 / 0) 70%);
   opacity: 0.4;
 }
 .hero__grid {
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgb(11 111 143 / 0.16) 1px, transparent 1.2px);
+  background-image: radial-gradient(rgb(74 88 106 / 0.16) 1px, transparent 1.2px);
   background-size: 28px 28px;
   -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 0%, transparent 75%);
   mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 0%, transparent 75%);
@@ -236,7 +236,7 @@ section[id] { scroll-margin-top: var(--header-h); }
   width: min(120vmax, 1600px);
   aspect-ratio: 1;
   border-radius: 50%;
-  border: 1.5px solid rgb(34 169 208 / 0.5);
+  border: 1.5px solid rgb(122 136 154 / 0.55);
   transform: translate(-50%, -50%) scale(0.08);
   opacity: 0;
 }
